@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+detection_report.txt
+forensic_report.txt
+incident_report.txt
+logs.txt
+.dist/
